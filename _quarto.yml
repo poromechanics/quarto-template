@@ -1,0 +1,69 @@
+project:
+  type: book
+  output-dir: /tmp/lectures/basis-fem/
+
+book:
+  title: "Basis functions of Finite Element Methods"
+  author: "Vikas Sharma"
+  date: "1/27/2025"
+  reader-mode: true
+  search: true
+  repo-url: https://github.com/poromechanics/basis-fem/
+  site-url: https://poromechanics.github.io/basis-fem
+  repo-actions: [edit, issue]
+  downloads: [pdf,epub]
+  sharing: [twitter, linkedin]
+  favicon: ./figures/favicon.png
+  cover-image: ./figures/cover.svg
+  cover-image-alt: Basis functions of FEM
+  twitter-card: true
+  page-navigation: true
+  page-footer: 
+    left: "Copyright 2025, Vikas Sharma" 
+    right: 
+      - icon: github
+        href: https://github.com/vickysharma0812
+      - icon: twitter
+        href: https://twitter.com/vickysharma0812
+      - icon: linkedin
+        href: https://linkedin.com/in/vickysharma0812
+  sidebar:
+      style: docked
+      background: light
+  chapters:
+    - index.md
+    - intro.md
+    - part: "Differential forms"
+      chapters:
+        - ./differential-complexes.md
+    - part: ./h1-conforming-basis.md
+      chapters:
+        - ./h1-conforming-line.md
+        - ./h1-conforming-triangle.md
+        - ./h1-conforming-quadrangle.md
+        - ./h1-conforming-tetrahedron.md
+        - ./h1-conforming-hexahedron.md
+    - part: ./hdiv-conforming-basis.md
+      chapters:
+        - ./hdiv-conforming-basis.md
+    - part: ./hcurl-conforming-basis.md
+      chapters:
+        - ./hcurl-conforming-basis.md
+    - part: ./numerical-integration.md
+      chapters:
+        - ./numerical-integration-line.md
+    - summary.md
+    - references.md
+
+bibliography: references.bib
+
+format:
+  html:
+    theme:
+      - cosmo
+      - brand
+  # pdf:
+  #   documentclass: scrreprt
+
+
+
